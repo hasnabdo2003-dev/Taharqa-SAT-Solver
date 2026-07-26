@@ -1,4 +1,4 @@
-​Title:
+Title:
 Taharqa: A Revolutionary High-Performance SAT Solver Outperforming Kissat on Symmetric Pigeonhole Benchmarks
 ​Alternative Title:
 Taharqa Solver Dominates Kissat: Revolutionary Structural Symmetry-Breaking Algorithm
@@ -15,3 +15,5 @@ WhatsApp Contact: +249 92 525 8694
 ​300-bit Arithmetic / Datapath CNF Instance (1,498 variables, 3,896 clauses): Resolved to SAT in 0.029 seconds with 0 Conflicts.
 ​Performance Note:
 The above benchmarks were executed on a hardware environment with limited CPU and memory resources. It is anticipated that running Taharqa on high-performance, enterprise-grade hardware environments will yield significantly lower execution times, achieving record-breaking performance levels.
+​Zenodo Record Link:
+https://zenodo.org/records/21577857
